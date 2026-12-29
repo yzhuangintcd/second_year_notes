@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BankRegistery>
+<Bank BankID= "1" Classification= "community" >
+<BankName>Allied Irish Bank</BankName> <BankManager>
+<title>Ms</title> <firstname>Sarah</firstname> <lastname>Greene</lastname>
+</BankManager>
+<Branch BranchID= "10" CounterService = "No"> <Name>AIB Ranelagh</Name>
+<NoOfATM>3</NoOfATM> </Branch>
+<Branch BranchID= "2" CounterService="yes"> <Name>AIB Crumlin</Name>
+<NoOfATM>1</NoOfATM> </Branch>
+</Bank>
+<Bank BankID="2" Classification="Commercial">
+<BankName>CitiBank Europe</BankName> <BankManager>
+<title>Mr</title> <firstname>Thomas</firstname> <firstname>Harry</firstname> <lastname>Duffy</lastname>
+</BankManager>
+<Branch BranchID ="5" CounterService ="no">
+<Name>CitiBank Dublin</Name>
+<NoOfATM/> </Branch>
+</Bank>
+<Bank BankID ="3" >
+<BankName>Bank Of Ireland</BankName> <BankManager>
+<firstname>Jean</firstname>
+<lastname>Murphy</lastname> </BankManager>
+</Bank> </BankRegistery>

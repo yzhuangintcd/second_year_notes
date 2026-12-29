@@ -1,0 +1,8 @@
+<ShoppingCentre>
+<Shop Code=’A’ NoOfProductLines=2>
+<ShopName>Eason</Shopname> <ShopManager>
+<title>Mr</title> <firstname>Sam</firstname> <lastname>Roberts</lastname>
+</ShopManager Status = “fulltime”> <Products>
+<Product_Name>Books</Product_Name> <Product_Name>Magazines</ProductName> <Product_Name>Stationary</Product_Name>
+</shop> </Products>
+</ShoppingCentre>

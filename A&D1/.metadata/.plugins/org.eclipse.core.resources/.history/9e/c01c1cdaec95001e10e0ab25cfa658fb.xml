@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8' ?> 
+<salespersondirectory>
+
+<salesperson area="north" identification="123456">
+<name> 
+<firstname>Harold</firstname>
+<lastname>Murray</lastname> 
+</name>
+<telephone Type ="mobile"> <number>0871234567</number> </telephone>
+<telephone Type ="Landline"> <number>014587884</number> </telephone>
+</salesperson>
+
+<salesperson area="southwest" > 
+<name>
+<firstname>Peter</firstname> <firstname>lames</firstname> <lastname>Finneagan</lastname>
+</name>
+<telephone Type ="mobile"> <number>0879922345</number> </telephone>
+<telephone Type =" Landline"> <number>045865768</number> </telephone>
+</salesperson>
+<salesperson identification="223445">
+<name>
+<firstname>Amy</firstname> <firstname>Jean</firstname> <lastname>Smith</lastname>
+</name>
+<telephone Type ="Landline">
+<number>04487994</number> </telephone>
+</salesperson> 
+</salespersondirectory>
