@@ -1,0 +1,17 @@
+• par: The aesthetics (margins, layout, dimensions, etc.) of a plot in R are defined by their respective
+graphical parameters. These parameters are stored internally as a dictionary and can be updated or
+viewed by using the par() function. To update these parameters specify them as arguments to the
+par() function as parameter = value pairs.
+• The parameters used in this session are
+– mar: A numerical vector of the form c(bottom, left, top, right) which gives the number of lines
+of margin (1 line of margin equals the height of 1 line of text) to be specified on the four sides
+of the plot. The default is c(5, 4, 4, 2) + 0.1. This is the margin between the plot and the plot
+boundary (inner margin).
+– oma: A vector of the form c(bottom, left, top, right) giving the size of the outer margins in lines
+of text. This is the margin between plot boundary and plotting window edge (outer margin).
+– mfcol, mfrow: These are used to split the plotting window into a grid to display multiple plots
+simultaneously. The grid dimensions are specified as a vector of the form c(nr, nc). Subsequent
+figures will be drawn in an nr-by-nc array in the plotting window by columns (mfcol), or rows
+(mfrow), respectively.
+• Run ?par to read more about the par() function and all the graphical parameters.
+• Now construct a histogram of the sample means from each of the 1000 samples.
