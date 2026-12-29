@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+
+
+<!DOCTYPE Cafe [
+	<!ELEMENT Cafe (Name, Menue) >
+	<!ELEMENT Name (#PCDATA) >
+	<!ELEMENT Menue (item*, Images*) >
+	<!ELEMENT item (#PCDATA) >
+	<!ELEMENT Images (#PCDATA) >
+
+    
+	<!ATTLIST item name CDATA #REQUIRED>
+    <!ATTLIST item allergens CDATA #REQUIRED>
+    <!ATTLIST item price CDATA #REQUIRED>
+
+]>
+
+
+
+
+<Cafe Name="café galerie">
+ 
+
+	<Menue>
+		<item name = "toasties"
+        allergens = "Milk, eggs, meat"
+        price = "10.5 Euros"
+        > 
+        </item>
+
+        <item name = "coffee"
+        allergens = "Milk"
+        price = "5.5 Euros"
+        > 
+        </item>
+        
+        <item name = "water"
+        allergens = "NA"
+        price = "5.5 Euros"
+        > 
+        
+        </item>
+
+        <item name = "monster energy drink"
+        allergens = "NA"
+        price = "2.5 euros"
+        > 
+        
+        </item>
+
+        <item name = "bread"
+        allergens = "mailk, eggs"
+        price = "2.5 euros"
+        > 
+        
+        </item>
+
+        <item name = "pasta"
+        allergens = "gluten"
+        price = "60 euros"
+        > 
+        
+        </item>
+
+        
+        
+            
+        <Images>menue items images</Images>
+
+    </Menue>
+
+	
+</Cafe>

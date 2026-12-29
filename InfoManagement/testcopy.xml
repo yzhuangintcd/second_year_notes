@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE Info [ <!ELEMENT Info (Person)*>
+<!ELEMENT Person (Name, FavCounty, FavMusic, ExpectedDateToGrad)>
+<!ELEMENT Name (#PCDATA) >
+<!ELEMENT FavCounty (#PCDATA)>
+<!ELEMENT FavMusic (#PCDATA)>
+<!ELEMENT ExpectedDateToGrad (#PCDATA)>
+<!ATTLIST Person Student_ID CDATA #REQUIRED>
+<!ATTLIST Name FirstName CDATA #REQUIRED>
+<!ATTLIST Name MiddleName CDATA #IMPLIED>
+<!ATTLIST Name LastName CDATA #REQUIRED>
+]>
+
+<Info>
+  <Person Student_ID="22335530">
+    <Name FirstName = "Yuchen" LastName = "Z">Yuchen Z</Name>
+    <FavCounty>Kerry</FavCounty>
+    <FavMusic>The Beatles</FavMusic>
+    <ExpectedDateToGrad>1/5/27</ExpectedDateToGrad>
+  </Person>
+  <Person  Student_ID="22334465">
+    <Name FirstName = "Lebron" MiddleName = "King" LastName = "James">Lebron James</Name>
+    <FavCounty>Dublin</FavCounty>
+    <FavMusic>The Migos</FavMusic>
+    <ExpectedDateToGrad>11//11/26</ExpectedDateToGrad>
+  </Person>
+</Info>
+

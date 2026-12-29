@@ -1,0 +1,27 @@
+<!DOCTYPE Art [
+    <!ELEMENT Art (ArtPiece+)>
+    <!ATTLIST ArtPiece ArtPieceID CDATA #REQUIRED>
+    <!ELEMENT ArtPiece (Title, artistName, price)>
+    <!ELEMENT Title (#PCDATA)>
+    <!ELEMENT artistName (#PCDATA)>
+    <!ELEMENT price (#PCDATA)>
+    
+]>
+<Art>
+    <ArtPiece ArtPieceID="0">
+        <Title>Bachelor's Walk, In Memory</Title>
+        <artistName>Jack B Yeats</artistName>
+        <price>1500000</price>
+    </ArtPiece>
+
+    <ArtPiece ArtPieceID="1">
+        <Title>Argenteuil Basin with a Single Sailboat</Title>
+        <artistName>Claude Monet</artistName>
+        <price>10000000</price>
+    </ArtPiece>
+    <ArtPiece ArtPieceID="2">
+        <Title>The Portrait of Omai</Title>
+        <artistName>Sir Joshua Reynolds</artistName>
+        <price>18000000</price>
+    </ArtPiece>
+</Art>

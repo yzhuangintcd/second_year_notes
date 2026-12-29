@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE reviews[
+<!ELEMENT reviews (entry*)>
+<!-- change #REQUIRED to  #IMPLIED if you want-->
+<!-- 1. the original file did not have CDATA in it -->
+<!-- 2. so entry NEED an element isbn that has to be declared-->
+<!ATTLIST entry isbn CDATA #REQUIRED>
+<!-- I dont think you can have review* and review2+ together -->
+<!ELEMENT entry   (title,price, price_total,review*)>
+<!ELEMENT title   (#PCDATA)>
+<!ELEMENT price   (#PCDATA)>
+<!ELEMENT price_total   (#PCDATA)>
+<!ELEMENT review  (#PCDATA)>
+]>
+
+<reviews>
+    <entry isbn="23456">
+        <title >Data on the Web</title>
+        <!--The closing tag of price total was wrong in the original -->
+        <price>9</price>
+        <price_total>34.95</price_total>
+        <review>
+               A very good discussion of semi-structured database
+               systems and XML.
+        </review>
+    </entry>
+    
+    <entry isbn="12345">
+        <title >Advanced Programming in the Unix environment </title>
+        <!-- the orginal file just has price, we can change or add this price total  -->
+        <price>65.95</price>
+        <price_total>123.45</price_total>
+        <review>
+               A clear and detailed discussion of UNIX programming.
+        </review>
+    </entry>
+    
+    <entry isbn="98764">
+        <title >TCP/IP Illustrated</title>
+        <price>9</price>
+        <price_total>65.95</price_total>
+               <!--  you move the thing into review -->
+        <!-- review did not have a closing tag in original file-->
+        <review>
+            a book i guess. One of the best books on TCP/IP.
+        </review>
+    </entry>
+    
+</reviews>
+

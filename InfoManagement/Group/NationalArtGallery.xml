@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?xml-stylesheet type="test/xsl" href="NationalArtGallery.xsl" ?>
+
+<!DOCTYPE NationalArtGallery [
+
+<!ELEMENT NationalArtGallery (ArtGallery)*>
+<!ELEMENT ArtGallery (Employee+, Location?, Capacity?, Art+)>
+<!ELEMENT Employee (Name) >
+<!ELEMENT Name (FirstName, MiddleName*, LastName)>
+<!ELEMENT FirstName (#PCDATA)>
+<!ELEMENT MiddleName (#PCDATA)>
+<!ELEMENT LastName (#PCDATA)>
+
+<!ELEMENT Location (#PCDATA ) >
+<!ELEMENT Capacity (#PCDATA)>
+
+<!ELEMENT Art (ArtInfo)>
+<!ELEMENT ArtInfo (ArtName, Style, InspiredBy*)>
+<!ELEMENT ArtName (#PCDATA)>
+<!ELEMENT Style (#PCDATA)>
+<!ELEMENT InspiredBy (#PCDATA)>
+
+<!ELEMENT Vistors (MembershipStatus)>
+<!ELEMENT MembershipStatus (#PCDATA)>
+
+<!ATTLIST ArtInfo ArtistName CDATA #REQUIRED>
+<!ATTLIST ArtInfo DataCreated CDATA #REQUIRED>
+<!ATTLIST Employee EmployeeID CDATA #REQUIRED>
+<!ATTLIST Employee EmployeeRole CDATA #REQUIRED>
+
+]>
+
+<NationalArtGallery>
+	<ArtGallery>
+        <!--The ArtGallery must contain the subtags mentioned in the brackets in the DTD -->
+        
+        <!--3 Employees with attributes EmployeeId and EmployeeRole-->
+        <!--As seen from the DTD above, those two fields are required for the declaration of Tag Employee this is done in the DTD using #REQUIRED,
+            Employees also have Name as a subtag
+            FirstName and LastName are required subtag for Name
+            MiddleName is not, this is done in the DTD using the * symbol on MiddleName -->
+		<Employee EmployeeID="12345" EmployeeRole = "Security">
+			<Name>
+				<FirstName>Sean</FirstName>
+				<LastName>Parker</LastName>
+			</Name>
+		</Employee>
+		
+		<Employee EmployeeID="67891" EmployeeRole = "Tour Guide">
+			<Name>
+				<FirstName>Mark</FirstName>
+				<MiddleName>Chris</MiddleName>
+				<LastName>O'Brain</LastName>
+			</Name>
+		</Employee>
+		
+		<Employee EmployeeID="92373" EmployeeRole = "Manager">
+			<Name>
+				<FirstName>Kevin</FirstName>
+				<LastName>Bacon</LastName>
+			</Name>
+		</Employee>
+		
+        <!--Location Tag-->
+		<Location>Merrion Square W, Dublin 2, D02 K303</Location>
+		
+        <!--Capacity Tag-->
+		<Capacity>300</Capacity>
+		
+        <!--3 Art tags which follows similar logic as the employee tag -->
+		<Art>
+			<ArtInfo ArtistName="MJ" DataCreated="01/03/2009">
+				<ArtName>Once upon a time</ArtName>
+				<Style>Modern</Style>
+			</ArtInfo>
+		</Art>
+
+		<Art>
+			<ArtInfo ArtistName = "LB" DataCreated = "04/12/1999">
+				<ArtName>Me, Myself and I</ArtName>
+				<Style>Portiat</Style>
+				<InspiredBy>MJ</InspiredBy>
+			</ArtInfo>
+		</Art>
+
+		<Art>
+			<ArtInfo ArtistName = "SC" DataCreated = "09/09/2009">
+				<ArtName>Night, Night</ArtName>
+				<Style>Modern</Style>
+			</ArtInfo>
+		</Art>
+		
+	</ArtGallery>
+</NationalArtGallery>

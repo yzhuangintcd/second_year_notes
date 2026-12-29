@@ -1,0 +1,1 @@
+count(/NationalArtGallery/ArtGallery/Employee)

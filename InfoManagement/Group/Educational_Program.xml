@@ -1,0 +1,119 @@
+<?xml version="1.0" ?>
+
+<!DOCTYPE educational_programs[
+<!ELEMENT educational_programs (event*)>
+<!ATTLIST event name CDATA #REQUIRED>
+<!ELEMENT event   (instructors+, date, time, price, capacity, participant_booked*, description)>
+<!ELEMENT instructors (name)>
+<!ELEMENT date   (#PCDATA)>
+<!ELEMENT time   (#PCDATA)>
+<!ELEMENT price   (#PCDATA)>
+<!ELEMENT capacity  (#PCDATA)>
+<!ELEMENT description (#PCDATA)> 
+<!ELEMENT participant_booked (name, age)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT age (#PCDATA)> 
+]>
+
+<educational_programs>
+    <event name="Turas trí Ghaeilge">
+        <instructors>
+            <name>John Smith</name>
+        </instructors>
+        <date>19 November</date>
+        <time>11:30-12:30</time>
+        <price>Free</price>
+        <capacity>50</capacity>
+        <participant_booked>
+            <name>Cora Zhang</name>
+            <age>19</age>
+        </participant_booked>
+        <participant_booked>
+            <name>Yuchen Zhuang</name>
+            <age>19</age>
+        </participant_booked>
+        <participant_booked>
+            <name>Ayushmaan Kumar Yadav</name>
+            <age>20</age>
+        </participant_booked>
+        <description>
+                Bí linn ar thuras ar chuid de bhuaicshaothair an bhailiúcháin.
+                Fáilte roimh chách. Ní gá é a chur in áirithe.
+        </description>
+    </event>
+    <event name="Sunday Family Drop-in">
+        <instructors>
+            <name>Kate Doyle</name>
+        </instructors>
+        <instructors>
+            <name>Cathal O'Neill</name>
+        </instructors>
+        <instructors>
+            <name>Betty Mulligan</name>
+        </instructors>
+        <date>19 November</date>
+        <time>11:30-13:30</time>
+        <price>Free</price>
+        <capacity>100</capacity>
+        <participant_booked>
+            <name>Patrick Murphy</name>
+            <age>41</age>
+        </participant_booked>
+        <participant_booked>
+            <name>Emma Murphy</name>
+            <age>7</age>
+        </participant_booked>
+        <participant_booked>
+            <name>Keerthi Sudhakar</name>
+            <age>30</age>
+        </participant_booked>
+        <participant_booked>
+            <name>Violet Sudhakar</name>
+            <age>4</age>
+        </participant_booked>
+        <participant_booked>
+            <name>Nadine Sudhakar</name>
+            <age>6</age>
+        </participant_booked>
+        <description>
+                Explore your creative side in the Gallery Courtyard at this drop-in family workshop. 
+                All materials provided. Families with children of all ages welcome, and you can stay for
+                as long or as little as you like. 
+        </description>
+
+    </event>
+    <event name="Tipple with Art">
+        <instructors>
+            <name>Mary Butler</name>
+        </instructors>
+        <date>23 November</date>
+        <time>17:45-20:00</time>
+        <price>55</price>
+        <capacity>15</capacity>
+        <participant_booked>
+            <name>Aalaa Mohammed</name>
+            <age>21</age>
+        </participant_booked>
+        <participant_booked>
+            <name>Cora Zhang</name>
+            <age>19</age>
+        </participant_booked>
+        <participant_booked>
+            <name>Nancy Heppe</name>
+            <age>35</age>
+        </participant_booked>
+        <participant_booked>
+            <name>Gerald Hoolihan</name>
+            <age>72</age>
+        </participant_booked>
+        <description>
+                No experience is necessary - an artist-facilitator will be on hand to guide you 
+                as you create your own version of Shades of Evening by Mildred Anne Butler. 
+                All you need to bring is your imagination, and we will provide everything else! 
+                Ticket price includes a canvas for your creation, use of all equipment and materials, 
+                plus a glass of prosecco or a soft drink. There's also an option to purchase a 
+                Gallery tote bag in which to carry your work home.
+                This event is strictly over 18s.
+        </description>
+    </event>
+</educational_programs>

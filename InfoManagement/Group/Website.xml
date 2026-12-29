@@ -1,0 +1,83 @@
+<?xml version="1.0"?>
+
+<?xml-stylesheet type="test/xsl" href="Website.xsl"?>
+<!DOCTYPE Website [
+	<!ELEMENT Website (Homepage, Subpage*, Developer+, Features*, Links*) >
+	<!ELEMENT Homepage (#PCDATA) >
+	<!ELEMENT Subpage (Info+, Images*) >
+	<!ELEMENT Info (#PCDATA) >
+	<!ELEMENT Images (#PCDATA) >
+	<!ELEMENT Developer (FrameWorkUsed*) >
+	<!ELEMENT FrameWorkUsed (#PCDATA) >
+	<!ELEMENT Features (SearchBar)>
+	<!ELEMENT SearchBar (SearchingAlgorithm*, DataBase)>
+	<!ELEMENT SearchingAlgorithm (#PCDATA)>
+	<!ELEMENT DataBase (#PCDATA) >
+
+	<!ELEMENT Links (SocialMedia*)>
+	<!ELEMENT SocialMedia (#PCDATA)>
+
+	<!ATTLIST Info Art CDATA #IMPLIED>
+	<!ATTLIST Info Artist CDATA #IMPLIED>
+	<!ATTLIST Info TypeOfEvent CDATA #IMPLIED>
+	<!ATTLIST Website MissionStatement CDATA #REQUIRED>
+    <!ATTLIST Homepage Name CDATA #REQUIRED>
+	<!ATTLIST Subpage Name CDATA #REQUIRED>
+	<!ATTLIST Subpage BackLinks CDATA #REQUIRED>
+	<!ATTLIST Developer DeveloperName CDATA #REQUIRED>
+	<!ATTLIST FrameworksUsed CurrentEdition CDATA #IMPLIED>
+]>
+
+
+<Website
+	MissionStatement="Our mission is to care for, interpret, 
+develop and showcase art in a way that makes the National Gallery 
+of Ireland an exciting place to encounter art. We aim to provide an 
+outstanding experience that inspires an interest in and an appreciation 
+of art for all. We are dedicated to bringing people and their art together.">
+
+	<Homepage Name="https://www.nationalgallery.ie/">This is the Homepage</Homepage>
+    <!--This website is not real-->
+	<Subpage Name="starstuff/ah/tour.ie"
+		BackLinks="https://www.nationalgallery.ie/">
+		<Info Art="Star stuff" Artist="AH">This piece of Art is created byblah blah blah, AH was inspired by blah blah blah</Info>
+		<Info TypeOfEvent="Tour">The tour will begin at 10:00, the tour guide is Mark, He will shoecase blah blah blah</Info>
+	</Subpage>
+
+	<Subpage
+		Name="https://shop.nationalgallery.ie/?_ga=2.166287038.163168902.1700256671-1731562702.1700256671"
+		BackLinks="https://www.nationalgallery.ie/">
+		<Info>This is a page on stuff people can buy from the National ArtGallery</Info>
+		<Images>https://shop.nationalgallery.ie/collections/lavery-on-location/products/national-gallery-of-ireland-2024-calendar</Images>
+	</Subpage>
+
+	<Subpage Name="https://www.nationalgallery.ie/gaeilge"
+		BackLinks="https://www.nationalgallery.ie/">
+		<Info>This is a page of the main page but its in Irish</Info>
+	</Subpage>
+
+	<Developer DeveloperName="John">
+		<FrameWorkUsed>ReactJS</FrameWorkUsed>
+		<FrameWorkUsed>MySQL</FrameWorkUsed>
+	</Developer>
+
+	<Developer DeveloperName="Bob">
+		<FrameWorkUsed>ReactJS</FrameWorkUsed>
+		<FrameWorkUsed>NodeJS</FrameWorkUsed>
+	</Developer>
+
+	<Features>
+		<SearchBar>
+			<SearchingAlgorithm>Linear Search</SearchingAlgorithm>
+			<DataBase>Pandas</DataBase>
+		</SearchBar>
+	</Features>
+
+	<Links>
+		<SocialMedia>Instagram</SocialMedia>
+		<SocialMedia>Meta</SocialMedia>
+		<SocialMedia>X</SocialMedia>
+		<SocialMedia>Tiktok</SocialMedia>
+	</Links>
+
+</Website>
