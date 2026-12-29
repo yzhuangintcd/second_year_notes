@@ -1,0 +1,1 @@
+printf("gA,gC,gD,gG,gI,gJ,gK,gM,gP,gQ,gR,gS,gT,gX,gZ = %d %d %d %d %d %d %d %d %d %d %d %d %d %d %d\n", gA, gC, gD, gG, gI, gJ, gK, gM, gP, gQ, gR, gS, gT, gX, gZ);

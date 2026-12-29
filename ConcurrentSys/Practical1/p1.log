@@ -1,0 +1,51 @@
+
+Hello Worlds [39404994]!
+
+Running 15 threads
+Creating thread 0
+Creating thread 1
+
+0: Hello World-536, from yzhuang!
+Creating thread 2
+
+1: Hello World-559, from yzhuang!
+Creating thread 3
+
+2: Hello World-358, from yzhuang!
+Creating thread 4
+
+3: Hello World-743, from yzhuang!
+Creating thread 5
+
+4: Hello World-471, from yzhuang!
+Creating thread 6
+
+5: Hello World-356, from yzhuang!
+Creating thread 7
+
+6: Hello World-535, from yzhuang!
+Creating thread 8
+
+7: Hello World-802, from yzhuang!
+Creating thread 9
+
+8: Hello World-811, from yzhuang!
+
+9: Hello World-958, from yzhuang!
+Creating thread 10
+Creating thread 11
+
+10: Hello World-747, from yzhuang!
+Creating thread 12
+Creating thread 13
+
+11: Hello World-948, from yzhuang!
+Creating thread 14
+
+12: Hello World-807, from yzhuang!
+
+13: Hello World-485, from yzhuang!
+
+14: Hello World-342, from yzhuang!
+
+All threads done by yzhuang, x = 15

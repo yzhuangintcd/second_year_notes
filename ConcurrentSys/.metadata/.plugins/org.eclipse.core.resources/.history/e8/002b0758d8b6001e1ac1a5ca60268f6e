@@ -1,0 +1,82 @@
+
+public class Main {
+
+	public static void main(String[] args) throws InterruptedException {
+		
+		// threads = a thread of execution in a program 
+		// (kind of like a virtual CPU)
+		// the JVM allows an application to have multiple threads 
+		// running concurrently
+		
+		// so each thread can executed parts of your code in parallel 
+		// with the main thread 
+		
+		// each thread has priority.
+		// threads with higher priority are executed in preference 
+		// compare to threads with lower priority
+		
+		// The java virtual machine will continue to executed threads until 
+		// either of the following occurs:
+		// 1. the exit method of class runtime is called 
+		// 2. all user threads have died
+		
+		// when a JVM starts, there is a thread which calls the main method
+		// this thread is called "main"
+		
+		// Daemon thread is a low priority threads that runs in background to perform
+		// tasks such as garbage collection
+		
+		// JVM terminates itself when all user threads (non-daemon threads) finish
+		// their execution
+		
+		// threads methods 
+		// System.out.println(Thread.activeCount()); // count active threads
+		// Thread.currentThread().setName("MAIN");
+		// System.out.println(Thread.currentThread().getName()); // get the current thread's name
+		
+		// Thread.currentThread().setPriority(10);
+		// System.out.println(Thread.currentThread().getPriority());
+		
+		// System.out.println(Thread.currentThread().isAlive());
+		
+		// count down !!!
+//		for (int i = 3; i > 0; i--) {
+//			System.out.println(i);
+//			Thread.sleep(1000);
+//		}
+		
+//		MyThread thread2 = new MyThread();
+//		thread2.setDaemon(true);
+//		thread2.start();
+		
+		// thread2.setName("thread2");
+		// thread2.setPriority(1);
+		// System.out.println(thread2.isAlive());
+		// System.out.println(thread2.getName());
+		// System.out.println(thread2.getPriority()); // it inherits the priority from the main, because the main thread created it.
+		
+		// System.out.println(Thread.activeCount());
+		
+		// -------------------------------------------
+		
+		// multi-threading = process of executing multiple threads simultaneously
+		// Helps to maximize utilization of CPU
+		// Threads are independent, they don't affect the execution of of other threads
+		
+		// an exception in thread will not interrupt other threads
+		//useful for serving multiple clients or multi-player games.
+		
+		MyThread thread1 = new MyThread();
+		
+		MyRunnable runnable1 = new MyRunnable();
+		Thread thread2 = new Thread(runnable1); // this way is more flexible, extend multiple classes
+		
+		thread1.setDaemon(true);
+		
+		thread1.start();
+		// thread1.join(); // this pauses the calling thread until thread1 is finished
+		thread2.start();
+		
+	}
+
+}

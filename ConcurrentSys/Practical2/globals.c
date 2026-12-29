@@ -1,0 +1,1 @@
+int gA, gC, gD, gG, gI, gJ, gK, gM, gP, gQ, gR, gS, gT, gX, gZ = 0;

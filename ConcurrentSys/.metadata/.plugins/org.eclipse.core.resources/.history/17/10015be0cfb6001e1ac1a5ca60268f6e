@@ -1,0 +1,50 @@
+
+public class Main {
+
+	public static void main(String[] args) throws InterruptedException {
+		
+		// threads = a thread of execution in a program 
+		// (kind of like a virtual CPU)
+		// the JVM allows an application to have multiple threads 
+		// running concurrently
+		
+		// so each thread can executed parts of your code in parallel 
+		// with the main thread 
+		
+		// each thread has priority.
+		// threads with higher priority are executed in preference 
+		// compare to threads with lower priority
+		
+		// The java virtual machine will continue to executed threads until 
+		// either of the following occurs:
+		// 1. the exit method of class runtime is called 
+		// 2. all user threads have died
+		
+		// when a JVM starts, there is a thread which calls the main method
+		// this thread is called "main"
+		
+		
+		// threads methods 
+		// System.out.println(Thread.activeCount()); // count active threads
+		// Thread.currentThread().setName("MAIN");
+		// System.out.println(Thread.currentThread().getName()); // get the current thread's name
+		
+		// Thread.currentThread().setPriority(10);
+		// System.out.println(Thread.currentThread().getPriority());
+		
+		//System.out.println(Thread.currentThread().isAlive());
+		
+		// count down !!!
+//		for (int i = 3; i > 0; i--) {
+//			System.out.println(i);
+//			Thread.sleep(1000);
+//		}
+		
+		MyThread thread2 = new MyThread();
+		thread2.start();
+		thread2.setName("thread2");
+		System.out.println(thread2.isAlive());
+		System.out.println(thread2.getName());
+	}
+
+}

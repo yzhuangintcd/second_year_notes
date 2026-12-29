@@ -1,0 +1,1 @@
+int gA,gC,gD,gG,gJ,gP,gQ,gR,gS,gZ = 0;
