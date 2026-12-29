@@ -1,0 +1,17 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     huff
+relocations:
+  - { offsetInCU: 0x26, offset: 0x26, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x100003490, symSize: 0x2C0 }
+  - { offsetInCU: 0x41, offset: 0x41, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x100003490, symSize: 0x2C0 }
+  - { offsetInCU: 0x26, offset: 0x1A5, size: 0x8, addend: 0x0, symName: _huffcoder_new, symObjAddr: 0x0, symBinAddr: 0x100003750, symSize: 0x94 }
+  - { offsetInCU: 0x42, offset: 0x1C1, size: 0x8, addend: 0x0, symName: _huffcoder_new, symObjAddr: 0x0, symBinAddr: 0x100003750, symSize: 0x94 }
+  - { offsetInCU: 0x86, offset: 0x205, size: 0x8, addend: 0x0, symName: _huffcoder_count, symObjAddr: 0x94, symBinAddr: 0x1000037E4, symSize: 0x110 }
+  - { offsetInCU: 0xF0, offset: 0x26F, size: 0x8, addend: 0x0, symName: _sort, symObjAddr: 0x1A4, symBinAddr: 0x1000038F4, symSize: 0x104 }
+  - { offsetInCU: 0x176, offset: 0x2F5, size: 0x8, addend: 0x0, symName: _huffcoder_build_tree, symObjAddr: 0x2A8, symBinAddr: 0x1000039F8, symSize: 0x1AC }
+  - { offsetInCU: 0x1EE, offset: 0x36D, size: 0x8, addend: 0x0, symName: _huffcoder_tree2table_helper, symObjAddr: 0x454, symBinAddr: 0x100003BA4, symSize: 0xE8 }
+  - { offsetInCU: 0x23C, offset: 0x3BB, size: 0x8, addend: 0x0, symName: _huffcoder_tree2table, symObjAddr: 0x53C, symBinAddr: 0x100003C8C, symSize: 0x70 }
+  - { offsetInCU: 0x26E, offset: 0x3ED, size: 0x8, addend: 0x0, symName: _huffcoder_print_codes, symObjAddr: 0x5AC, symBinAddr: 0x100003CFC, symSize: 0x90 }
+  - { offsetInCU: 0x2AE, offset: 0x42D, size: 0x8, addend: 0x0, symName: _huffcoder_encode, symObjAddr: 0x63C, symBinAddr: 0x100003D8C, symSize: 0x18 }
+  - { offsetInCU: 0x2EE, offset: 0x46D, size: 0x8, addend: 0x0, symName: _huffcoder_decode, symObjAddr: 0x654, symBinAddr: 0x100003DA4, symSize: 0x18 }
+...

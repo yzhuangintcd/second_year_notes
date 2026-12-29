@@ -1,0 +1,19 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     nybble_array
+relocations:
+  - { offsetInCU: 0x26, offset: 0x26, size: 0x8, addend: 0x0, symName: _nybble_array_new, symObjAddr: 0x0, symBinAddr: 0x10000326C, symSize: 0xB0 }
+  - { offsetInCU: 0x59, offset: 0x59, size: 0x8, addend: 0x0, symName: _nybble_array_new, symObjAddr: 0x0, symBinAddr: 0x10000326C, symSize: 0xB0 }
+  - { offsetInCU: 0xAB, offset: 0xAB, size: 0x8, addend: 0x0, symName: _get_nybble_value, symObjAddr: 0xB0, symBinAddr: 0x10000331C, symSize: 0x7C }
+  - { offsetInCU: 0x10B, offset: 0x10B, size: 0x8, addend: 0x0, symName: _set_nybble_value, symObjAddr: 0x12C, symBinAddr: 0x100003398, symSize: 0x84 }
+  - { offsetInCU: 0x175, offset: 0x175, size: 0x8, addend: 0x0, symName: _nybble_array_free, symObjAddr: 0x1B0, symBinAddr: 0x10000341C, symSize: 0x28 }
+  - { offsetInCU: 0x199, offset: 0x199, size: 0x8, addend: 0x0, symName: _unsigned_to_nybble_array, symObjAddr: 0x1D8, symBinAddr: 0x100003444, symSize: 0x7C }
+  - { offsetInCU: 0x1F9, offset: 0x1F9, size: 0x8, addend: 0x0, symName: _nybble_array_to_unsigned, symObjAddr: 0x254, symBinAddr: 0x1000034C0, symSize: 0x84 }
+  - { offsetInCU: 0x24B, offset: 0x24B, size: 0x8, addend: 0x0, symName: _print_raw_bytes_nybble_array, symObjAddr: 0x2D8, symBinAddr: 0x100003544, symSize: 0x88 }
+  - { offsetInCU: 0x26, offset: 0x2EA, size: 0x8, addend: 0x0, symName: _check_new_nybble_array, symObjAddr: 0x0, symBinAddr: 0x1000035CC, symSize: 0x16C }
+  - { offsetInCU: 0x41, offset: 0x305, size: 0x8, addend: 0x0, symName: _check_new_nybble_array, symObjAddr: 0x0, symBinAddr: 0x1000035CC, symSize: 0x16C }
+  - { offsetInCU: 0x93, offset: 0x357, size: 0x8, addend: 0x0, symName: _check_set_nybble_array, symObjAddr: 0x16C, symBinAddr: 0x100003738, symSize: 0xCC }
+  - { offsetInCU: 0xD7, offset: 0x39B, size: 0x8, addend: 0x0, symName: _check_get_nybble_array, symObjAddr: 0x238, symBinAddr: 0x100003804, symSize: 0x12C }
+  - { offsetInCU: 0x129, offset: 0x3ED, size: 0x8, addend: 0x0, symName: _check_unsigned_to_nybble_array, symObjAddr: 0x364, symBinAddr: 0x100003930, symSize: 0x270 }
+  - { offsetInCU: 0x1D1, offset: 0x495, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x5D4, symBinAddr: 0x100003BA0, symSize: 0x134 }
+...
